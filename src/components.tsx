@@ -14,7 +14,7 @@ const iconMap: Record<ServiceIcon, typeof Home> = { home: Home, sofa: Sofa, ware
 export function BrandMark({ compact = false }: { compact?: boolean }) {
   return (
     <span className={`brand-mark ${compact ? 'brand-mark--compact' : ''}`}>
-      <img src="/logo.png" alt="Lindline Graham Services" />
+      <img src="/logo-circle.png" alt="Lindline Graham Services" />
       <span className="brand-copy"><strong>LINDLINE</strong><small>GRAHAM SERVICES</small></span>
     </span>
   );
@@ -69,7 +69,7 @@ export function Footer({ navigate }: { navigate: Navigate }) {
 }
 
 export function PageLoader() {
-  return <div className="page-loader"><div className="loader-orbit"><span></span><img src="/logo.png" alt="" /></div><p>Preparing your space</p></div>;
+  return <div className="page-loader"><div className="loader-orbit"><span></span><img src="/logo-circle.png" alt="" /></div><p>Preparing your space</p></div>;
 }
 
 export function BackToTop() {
